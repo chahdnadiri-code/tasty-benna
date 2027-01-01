@@ -1,0 +1,13 @@
+/* Ajouts au style d'origine (style.css) : nouveau logo, plats à essayer, jours, pied de page */
+:root{--point:var(--cuivre)}.hero,header.pose,footer{--point:#e5a678}
+header .mot{height:44px;width:auto}.rond svg{width:100%;height:auto}header .rond{width:46px;height:46px}header.pose .rond{--point:var(--cuivre)}header .rond{--point:#e5a678}
+.hero h1{width:min(66vw,540px)}.hero .mot.geant{height:auto;width:100%}
+#vedettes{margin-top:clamp(40px,5vw,70px)}#vedettes h2{font-size:clamp(32px,4vw,48px)}
+.ved{display:grid;grid-auto-flow:column;grid-auto-columns:64%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:22px;scrollbar-width:none}.ved::-webkit-scrollbar{display:none}.ved .tu{scroll-snap-align:start;animation:none}
+@media(min-width:820px){.ved{grid-auto-flow:row;grid-template-columns:repeat(3,1fr);overflow:visible}.ved .tu img{aspect-ratio:4/3}}
+.jourseul{font-size:14px;color:var(--cuivre);font-weight:600;text-align:right;min-width:66px}
+.lien0{background:none;border:0;min-height:44px;text-decoration:underline;text-underline-offset:4px;cursor:pointer;justify-self:center}
+.pied{height:92px;margin-bottom:16px}footer{padding-top:56px}footer .in{display:grid;gap:32px;align-items:start}footer nav,footer .co{display:grid;gap:4px;justify-items:start}footer a{min-height:36px;display:inline-flex;align-items:center;text-underline-offset:4px}footer nav a{text-decoration:none}footer nav a:hover{text-decoration:underline}footer .in>.doux{border-top:1px solid #ffffff26;padding-top:20px;max-width:none}
+@media(min-width:760px){footer .in{grid-template-columns:1.6fr 1fr 1fr}footer .in>.doux{grid-column:1/-1}}
+/* Le fondu du film ne doit pas se répéter sur le dernier pixel */
+.film{-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;clip-path:inset(0 0 3px)}
