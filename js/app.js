@@ -121,7 +121,7 @@ function accord(k){const{n,c}=IT[k];
   if(c==='Brochettes'||c==='Rôtisserie')return{b:[...AGR,'Jus de citron et gingembre',...EAU],e:['Salade marocaine','Zaalouk','Carottes marinées'],w:'Grillades et fraîcheur, ça marche toujours.'};
   if(c==='Plats')return{b:[...AGR,'Jus de pomme',...EAU],e:['Soupe aux légumes','Salade marocaine'],w:'Un plat complet, avec de quoi se rafraîchir.'};
   if(c==='Pâtes'||c==='Pizzas')return{b:[...AGR,...EAU],e:['Salade marocaine'],w:'Simple et généreux, avec une boisson fraîche.'};
-  return{b:[...AGR,'Jus de pomme',...EAU],e:[],w:'Sur le pouce, avec une boisson fraîche.'}}
+  return{b:[...AGR,'Jus de pomme',...EAU],e:[],w:c==='Pasticcios'?'Bien chaud et gratiné, avec une boisson fraîche.':'Rapide et gourmand, avec une boisson fraîche.'}}
 const PRINC=['Plats','Brochettes','Tajines','Pizzas','Pâtes','Burgers','Tacos','Sandwichs','Shawarma poulet','Pasticcios','Rôtisserie'];
 const dispo=k=>k&&!DB.off[k.replace(/-\d$/,'')],auHasard=l=>l[Math.random()*l.length|0];
 function repas(b){const T=[];for(const p of Object.keys(IT)){if(!PRINC.includes(IT[p].c)||!dispo(p)||/ large$|entier|½/.test(IT[p].n))continue;const a=accord(p);
